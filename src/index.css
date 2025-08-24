@@ -1,0 +1,113 @@
+/* fondo de estilo*/
+:root{
+  --auth-bg: radial-gradient(1200px 600px at 50% -20%, #263238 0%, transparent 60%),
+             linear-gradient(180deg, #0f1418 0%, #111820 100%);
+  --auth-img: url(''); 
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  background: var(--auth-bg), var(--auth-img);
+  background-size: cover;
+  background-attachment: fixed;
+  color: #e8eef2;
+}
+
+.auth-container{
+  min-height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 48px 16px;
+}
+
+/*tarjeta*/
+.auth-card{
+  width: 100%;
+  max-width: 460px;
+  background: rgba(20, 26, 32, 0.65);
+  border: 1px solid rgba(255,255,255,0.06);
+  backdrop-filter: blur(8px);
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.45);
+}
+
+/* titulo*/
+.auth-title{
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  font-weight: 700;
+  color: #dfe7ee;
+}
+
+/* estilos de entrada de datos */
+.form-control-underlined{
+  background: transparent !important;
+  border: none;
+  border-bottom: 1px solid rgba(255,255,255,0.25);
+  border-radius: 0;
+  color: #e8eef2;
+  padding-left: 0;
+  padding-right: 0;
+  padding-bottom: 10px;
+  transition: border-color .2s ease, box-shadow .2s ease, color .2s ease;
+}
+
+.form-control-underlined::placeholder{
+  color: rgba(232,238,242,0.55);
+}
+
+.form-control-underlined:focus{
+  box-shadow: 0 6px 0 -4px rgba(46, 204, 113, 0.8);
+  border-bottom-color: #2ecc71;
+  outline: none;
+  color: #fff;
+}
+
+/*esquema oscuro*/
+.is-valid.form-control-underlined{
+  border-bottom-color: #37d67a !important;
+  box-shadow: 0 6px 0 -4px rgba(55, 214, 122, 0.8);
+}
+.is-invalid.form-control-underlined{
+  border-bottom-color: #ff6b6b !important;
+  box-shadow: 0 6px 0 -4px rgba(255, 107, 107, 0.8);
+}
+
+/* Textos */
+.text-dim{ color: rgba(232,238,242,0.7); }
+.link-muted{ color: rgba(232,238,242,0.8); }
+.link-muted:hover{ color: #fff; }
+
+/* animaciòn del boton sign in*/
+.btn-emerald{
+  background-color: #2ecc71;
+  border-color: #2ecc71;
+  color: #0c1410;
+  font-weight: 700;
+  letter-spacing: .08em;
+}
+.btn-emerald:hover{
+  background-color: #28c267;
+  border-color: #28c267;
+  color: #08120c;
+}
+
+/* Navbar */
+.topbar{
+  position: absolute;
+  top: 14px; left: 0; right: 0;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 0 24px; color: rgba(232,238,242,0.85);
+  font-size: 14px;
+}
+.topbar a{ color: rgba(232,238,242,0.85); text-decoration: none; }
+.topbar a:hover{ color: #fff; }
+.logo-dot{
+  width: 28px; height: 28px; border-radius: 50%;
+  display: inline-flex; align-items:center; justify-content:center;
+  background: #2ecc71; color: #0b1410; font-weight: 900;
+}
